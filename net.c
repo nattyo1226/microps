@@ -44,21 +44,21 @@ net_device_output(struct net_device *dev, uint16_t type, const uint8_t *data, si
 int
 net_init(void)
 {
-    infof( "initialize...");
+    infof("initialize...");
     if (platform_init() == -1) {
-        errorf( "platform_init() failure");
+        errorf("platform_init() failure");
         return -1;
     }
-    infof( "success");
+    infof("success");
     return 0;
 }
 
 int
 net_run(void)
 {
-    infof( "startup...");
+    infof("startup...");
     if (platform_run() == -1) {
-        errorf( "platform_run() failure");
+        errorf("platform_run() failure");
         return -1;
     }
     return 0;
@@ -67,10 +67,10 @@ net_run(void)
 int
 net_shutdown(void)
 {
-    infof( "shutting down...");
+    infof("shutting down...");
     if (platform_shutdown() == -1) {
-        warnf( "platform_shutdown() failure");
+        warnf("platform_shutdown() failure");
     }
-    infof( "success");
+    infof("success");
     return 0;
 }
